@@ -1,4 +1,4 @@
-# Project Wiki
+# [Home](Home)
 
 Welcome to the project documentation.
 
