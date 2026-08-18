@@ -1,4 +1,4 @@
-* Home
+# [Home](Home)
 ## transfer function
 ## mason formula
 - loops
